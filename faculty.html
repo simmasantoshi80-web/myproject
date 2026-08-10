@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Faculty</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Header */
+header{
+    background:#003366;
+    color:white;
+    padding:20px 40px 40px;
+    position:relative;
+    text-align:center;
+}
+
+/* Home Button */
+.home-btn{
+    position:absolute;
+    top:20px;
+    left:20px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    border:2px solid white;
+    padding:10px 20px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:white;
+    color:#003366;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+h2{
+    text-align:center;
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.faculty{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.2);
+    text-align:center;
+    padding:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #00509e;
+}
+
+.card h3{
+    margin:15px 0 5px;
+    color:#003366;
+}
+
+.card p{
+    color:#555;
+    margin:5px 0;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+    <a href="index.html" class="home-btn">🏠 Home</a>
+
+    <h1>Chaitanya Degree College</h1>
+    <p>Faculty Members</p>
+
+</header>
+
+<div class="container">
+
+    <h2>Our Faculty</h2>
+
+    <div class="faculty">
+
+        <div class="card">
+            <img src="images/sir.jpeg" alt="Sunil Kumar">
+            <h3>Mr. Sunil Kumar</h3>
+            <p>Lecturer</p>
+            <p>Commerce</p>
+            <p>Email: sunilkumar@chaitanya.edu</p>
+        </div>
+
+        <div class="card">
+            <img src="images/madam.jpeg" alt="Mahalaxmi">
+            <h3>Ms. Mahalaxmi</h3>
+            <p>Lecturer</p>
+            <p>Internship</p>
+            <p>Email: mahalaxmi@chaitanya.edu</p>
+        </div>
+
+        <div class="card">
+            <img src="images/karthi.jpeg" alt="Karthi Kumar">
+            <h3>Mr. Karthi Kumar</h3>
+            <p>Lecturer</p>
+            <p>Computer Science</p>
+            <p>Email: karthikumar@chaitanya.edu</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Chaitanya Degree College | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

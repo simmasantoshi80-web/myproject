@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Science Laboratory</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#00695c;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:30px auto;
+        }
+
+        .lab-section{
+            display:flex;
+            flex-wrap:wrap;
+            align-items:center;
+            gap:30px;
+        }
+
+        .lab-section img{
+            width:500px;
+            max-width:100%;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .content{
+            flex:1;
+        }
+
+        .content h2{
+            color:#00695c;
+            margin-bottom:15px;
+        }
+
+        .content p{
+            font-size:17px;
+            line-height:1.8;
+        }
+
+        .features{
+            margin-top:40px;
+        }
+
+        .features h2{
+            color:#00695c;
+            margin-bottom:20px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#00695c;
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#00695c;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:40px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>College Science Laboratory</h1>
+    <p>Learning Through Practical Experiments</p>
+</header>
+
+<div class="container">
+
+    <section class="lab-section">
+
+        <img src="C:\Users\User\Desktop\COLLEGE\images\science.jpeg">
+
+        <div class="content">
+            <h2>About Our ScienceLab</h2>
+
+            <p>
+                Our Science Laboratory provides students with hands-on
+                experience in Physics, Chemistry, and Biology. The lab is
+                equipped with modern instruments, safety equipment, and
+                spacious workstations that help students perform experiments
+                and enhance their practical knowledge.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Laboratory Facilities</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🧪 Chemistry Lab</h3>
+                <p>Modern equipment for chemical experiments and analysis.</p>
+            </div>
+
+            <div class="card">
+                <h3>⚛ Physics Lab</h3>
+                <p>Advanced instruments for electrical and mechanical experiments.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔬 Biology Lab</h3>
+                <p>Microscopes, specimens, and models for biological studies.</p>
+            </div>
+
+            <div class="card">
+                <h3>🛡 Safety Equipment</h3>
+                <p>First aid kits, fire extinguishers, gloves, goggles, and lab coats.</p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Research Support</h3>
+                <p>Reference books and digital resources for scientific research.</p>
+            </div>
+
+            <div class="card">
+                <h3>👨‍🔬 Expert Guidance</h3>
+                <p>Experienced faculty and lab assistants provide practical training.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Chaitanya College | Science Laboratory</p>
+</footer>
+
+</body>
+</html>

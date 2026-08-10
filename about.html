@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    line-height:1.6;
+    color:#333;
+}
+
+header{
+    background:#0b3d91;
+    color:#fff;
+    padding:20px 0;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+nav{
+    text-align:center;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+.hero{
+    background:url("images/about.jpeg") center center/cover no-repeat;
+    height:550px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+section{
+    padding:60px 0;
+}
+
+h2{
+    text-align:center;
+    color:#0b3d91;
+    margin-bottom:25px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0b3d91;
+    margin-bottom:10px;
+}
+
+.mission{
+    background:#eef5ff;
+}
+
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}x
+     </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="course.html">Course</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="library.html">Library</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+    </div>
+  </header>
+
+  <!-- About Section -->
+<section class="hero">
+    <div>
+        <h1>About Chaitanya College</h1>
+        <p>Knowledge • Excellence • Success</p>
+    </div>
+</section>
+  <section>
+    <div class="container">
+      <h2>Who We Are</h2>
+      <p>
+        CHAITANYA College is a premier institution dedicated to academic excellence, innovation, and holistic development. 
+        Located in Srungavarapukota,VZM, Andhra Pradesh, we offer undergraduate and postgraduate programs across science, 
+        commerce, and arts. Our mission is to empower students with knowledge, skills, and values to succeed in a 
+        global world.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission Vision Values -->
+  <section class="mission">
+    <div class="container">
+      <h2>Our Foundation</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Our Mission</h3>
+          <p>To provide quality education that fosters critical thinking, creativity, and social responsibility.</p>
+        </div>
+        <div class="card">
+          <h3>Our Vision</h3>
+          <p>To be a leading center of learning that produces leaders and change-makers for tomorrow.</p>
+        </div>
+        <div class="card">
+          <h3>Core Values</h3>
+          <p>Integrity, Excellence, Diversity, and Community Service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section>
+    <div class="container">
+      <h2>By The Numbers</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>600+</h3>
+          <p>Students Enrolled</p>
+        </div>
+        <div class="card">
+          <h3>50+</h3>
+          <p>Faculty Members</p>
+        </div>
+        <div class="card">
+          <h3>19+</h3>
+          <p>Academic Programs</p>
+        </div>
+        <div class="card">
+          <h3>98%</h3>
+          <p>Placement Rate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 CHAITANYA College,srungavarapukota. All Rights Reserved.</p>
+      <p>Contact: info@chaitanya college.edu | +91 </p>
+    </div>
+  </footer>
+
+
+</body>
+</html>

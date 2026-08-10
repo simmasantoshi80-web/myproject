@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+/* Home Button */
+.home-btn{
+    position:absolute;
+    top:20px;
+    left:20px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    border:2px solid white;
+    padding:10px 20px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:white;
+    color:#003366;
+}
+
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.gallery-item{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.gallery-item:hover{
+    transform:scale(1.05);
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.caption{
+    padding:15px;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    color:#003366;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+        <a href="index.html" class="home-btn">🏠 Home</a>
+
+    <h1>College Photo Gallery</h1>
+    <p>Campus Life | Events | Classrooms | Library</p>
+</header>
+
+<section class="gallery">
+
+    <div class="gallery-item">
+        <img src="college.jpeg">
+        <div class="caption">College Campus</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/library.jpeg">
+        <div class="caption">Library</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/classroom.jpeg">
+        <div class="caption">Classroom</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/collegeground.jpeg">
+        <div class="caption">SportsGround</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/computerlab.jpeg">
+        <div class="caption">ComputerLab</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/collegeevent.jpeg">
+        <div class="caption">CollegeEventS</div>
+    </div>
+
+</section>
+
+</body>
+</html>

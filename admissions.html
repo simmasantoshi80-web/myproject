@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Admission</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        /* Header */
+        header{
+            background:#0b3d91;
+            color:#fff;
+            padding:15px 0;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        header .container{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin-left:20px;
+            padding:8px 12px;
+            border-radius:5px;
+            transition:.3s;
+        }
+
+        nav a:hover,
+        nav a.active{
+            background:#fff;
+            color:#0b3d91;
+        }
+
+        /* Hero Section */
+        .hero{
+            display:flex;
+            align-items:center;
+            gap:40px;
+            padding:50px 0;
+            flex-wrap:wrap;
+        }
+
+        .hero img{
+            width:500px;
+            max-width:100%;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,.2);
+        }
+
+        .content{
+            flex:1;
+        }
+
+        .content h2{
+            color:#0b3d91;
+            margin-bottom:20px;
+            font-size:35px;
+        }
+
+        .content p{
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        /* Process */
+        .section-title{
+            text-align:center;
+            color:#0b3d91;
+            font-size:32px;
+            margin:40px 0 30px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(2,1fr);
+            gap:25px;
+            margin-bottom:50px;
+        }
+
+        .card{
+            background:#fff;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,.1);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#0b3d91;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            line-height:1.6;
+        }
+
+        /* Footer */
+        footer{
+            background:#0b3d91;
+            color:#fff;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+
+            header .container{
+                flex-direction:column;
+            }
+
+            nav{
+                margin-top:15px;
+            }
+
+            nav a{
+                display:inline-block;
+                margin:5px;
+            }
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .cards{
+                grid-template-columns:1fr;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+
+        <div class="logo">Chaitanya College</div>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="course.html">Course</a>
+            <a href="admissions.html">admissions<a>
+            <a href="library.html">Library</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<div class="container">
+
+    <section class="hero">
+
+        <img src="images/addimission.jpeg" alt="Admission">
+
+        <div class="content">
+
+            <h2>Welcome to Admissions</h2>
+
+            <p>
+                Join our college and begin your journey toward academic excellence.
+                We offer undergraduate and postgraduate programs with experienced
+                faculty, modern classrooms, laboratories, library facilities,
+                sports, placement assistance, and student-friendly learning
+                environments to help you build a successful career.
+            </p>
+
+        </div>
+
+    </section>
+
+    <h2 class="section-title">Admission Process</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>1. Application</h3>
+            <p>Fill out the online or offline admission application form with all required details.</p>
+        </div>
+
+        <div class="card">
+            <h3>2. Document Verification</h3>
+            <p>Submit your academic certificates, ID proof, photographs, and other required documents.</p>
+        </div>
+
+        <div class="card">
+            <h3>3. Fee Payment</h3>
+            <p>Pay the admission fee through online banking, UPI, or at the college office.</p>
+        </div>
+
+        <div class="card">
+            <h3>4. Enrollment</h3>
+            <p>Receive your admission confirmation, student ID card, and class schedule.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Chaitanya College. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Cafeteria</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#E67E22;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+.cafeteria{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:30px;
+}
+
+.cafeteria img{
+    width:500px;
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.content{
+    flex:1;
+}
+
+.content h2{
+    color:#E67E22;
+    margin-bottom:15px;
+}
+
+.content p{
+    font-size:17px;
+    line-height:1.8;
+}
+
+.features{
+    margin-top:40px;
+}
+
+.features h2{
+    text-align:center;
+    color:#E67E22;
+    margin-bottom:25px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    color:#E67E22;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#555;
+    font-size:15px;
+}
+
+footer{
+    background:#E67E22;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>College Cafeteria</h1>
+    <p>Fresh, Healthy & Hygienic Food for Every Student</p>
+</header>
+
+<div class="container">
+
+    <section class="cafeteria">
+
+        <img src="images/cafeteria.jpeg">
+
+        <div class="content">
+            <h2>About Our Cafeteria</h2>
+
+            <p>
+                Our college cafeteria offers a clean and comfortable dining
+                environment with a variety of healthy and delicious meals.
+                Students and staff can enjoy breakfast, lunch, snacks,
+                beverages, and fresh refreshments at affordable prices.
+                Hygiene and food quality are our top priorities.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Cafeteria Facilities</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🍽 Hygienic Food</h3>
+                <p>Freshly prepared meals using quality ingredients.</p>
+            </div>
+
+            <div class="card">
+                <h3>🥗 Healthy Menu</h3>
+                <p>Nutritious breakfast, lunch, snacks, and beverages.</p>
+            </div>
+
+            <div class="card">
+                <h3>☕ Refreshments</h3>
+                <p>Tea, coffee, fresh juices, and soft drinks available.</p>
+            </div>
+
+            <div class="card">
+                <h3>🪑 Spacious Seating</h3>
+                <p>Comfortable dining area for students and faculty.</p>
+            </div>
+
+            <div class="card">
+                <h3>💳 Affordable Prices</h3>
+                <p>Tasty food served at student-friendly prices.</p>
+            </div>
+
+            <div class="card">
+                <h3>🧼 Clean Environment</h3>
+                <p>Daily cleaning and high standards of hygiene.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Chaitanya College | Cafeteria</p>
+</footer>
+
+</body>
+</html>

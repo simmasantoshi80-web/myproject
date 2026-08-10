@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Facilities</title>
+
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+.facilities{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+    display:flex;
+    flex-direction:column;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#003366;
+    padding:15px;
+    text-align:center;
+}
+
+.card p{
+    padding:0 15px;
+    color:#555;
+    line-height:1.6;
+    text-align:center;
+    flex-grow:1;
+}
+
+/* Button Style */
+.btn{
+    display:block;
+    width:fit-content;
+    margin:20px auto;
+    padding:12px 25px;
+    background:#003366;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff9800;
+    color:#fff;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+/* Home Button */
+.home-btn{
+    position:absolute;
+    top:20px;
+    left:20px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    border:2px solid white;
+    padding:10px 20px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:white;
+    color:#003366;
+}
+    </style>
+
+</head>
+<body>
+
+<header >
+
+     <a href="index.html" class="home-btn">🏠 Home</a>
+    <h1>Our College Facilities</h1>
+    <p>Providing the Best Learning Environment</p>
+</header>
+
+<div class="container">
+
+    <div class="facilities">
+
+        <!-- Library -->
+        <div class="card">
+            <img src="images/library.jpeg" alt="Library">
+            <h3>Library</h3>
+            <p>
+                A well-stocked library with thousands of books, journals,
+                newspapers, and digital resources for students.
+            </p>
+            <a href="library.html" class="btn">View Library</a>
+        </div>
+
+        <!-- ComputerLab -->
+        <div class="card">
+            <img src="images/computerlab.jpeg" alt="ComputerLab">
+            <h3>Computer_Lab</h3>
+            <p>
+                Modern computer labs equipped with high-speed internet,
+                latest software, and advanced computing facilities.
+            </p>
+            <a href="computerlab.html" class="btn">View ComputerLab</a>
+        </div>
+
+        <!-- ScienceLab -->
+        <div class="card">
+            <img src="images/science.jpeg" alt="ScienceLab">
+            <h3>ScienceLaboratory</h3>
+            <p>
+                Fully equipped physics, chemistry, and biology laboratories
+                for practical learning and research.
+            </p>
+            <a href="sciencelab.html" class="btn">View ScienceLab</a>
+        </div>
+
+        <!-- SportsGround -->
+        <div class="card">
+            <img src="images/collegeground.jpeg" alt="SportsGround">
+            <h3>SportsComplex</h3>
+            <p>
+                Indoor and outdoor sports facilities including cricket,
+                football, volleyball, basketball, and a gymnasium.
+            </p>
+            <a href="collegeground.html" class="btn">View Ground</a>
+        </div>
+
+        <!-- Hostel -->
+        <div class="card">
+            <img src="images/hostel.jpg" alt="Hostel">
+            <h3>Hostel</h3>
+            <p>
+                Comfortable hostel accommodation with Wi-Fi, security,
+                dining hall, and recreation facilities.
+            </p>
+            <a href="C:\Users\User\Desktop\college\hostel.html" class="btn">View Hostel</a>
+        </div>
+
+        <!-- Cafeteria -->
+        <div class="card">
+            <img src="images/cafeteria.jpeg" alt="Cafeteria">
+            <h3>Cafeteria</h3>
+            <p>
+                Spacious cafeteria serving hygienic and nutritious meals,
+                snacks, and beverages for students and staff.
+            </p>
+            <a href="cafeteria.html" class="btn">View Cafeteria</a>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 chaitanya College. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

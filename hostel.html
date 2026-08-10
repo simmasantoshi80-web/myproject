@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Hostel</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+.hostel{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
+
+.hostel img{
+    width:500px;
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.content{
+    flex:1;
+}
+
+.content h2{
+    color:#8B4513;
+    margin-bottom:15px;
+}
+
+.content p{
+    font-size:17px;
+    line-height:1.8;
+}
+
+.features{
+    margin-top:40px;
+}
+
+.features h2{
+    color:#8B4513;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    color:#8B4513;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:15px;
+    color:#555;
+}
+
+footer{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>College Hostel</h1>
+    <p>Comfortable, Safe and Student-Friendly Accommodation</p>
+</header>
+
+<div class="container">
+
+    <section class="hostel">
+
+        <img src="images/hostel.jpg">
+
+        <div class="content">
+            <h2>About Our Hostel</h2>
+
+            <p>
+                Our college hostel provides a comfortable and secure living
+                environment for students. The hostel offers spacious rooms,
+                nutritious meals, Wi-Fi connectivity, 24/7 security, clean
+                surroundings, and recreational facilities to ensure students
+                enjoy a pleasant and productive campus life.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Hostel Facilities</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🛏 Spacious Rooms</h3>
+                <p>Well-furnished single and shared rooms with study tables and beds.</p>
+            </div>
+
+            <div class="card">
+                <h3>🍽 Dining Hall</h3>
+                <p>Healthy, hygienic, and nutritious meals served every day.</p>
+            </div>
+
+            <div class="card">
+                <h3>📶 Free Wi-Fi</h3>
+                <p>High-speed internet access for learning and communication.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔒 24×7 Security</h3>
+                <p>CCTV surveillance and security staff ensure student safety.</p>
+            </div>
+
+            <div class="card">
+                <h3>🧺 Laundry Service</h3>
+                <p>Convenient laundry and washing facilities for hostel residents.</p>
+            </div>
+
+            <div class="card">
+                <h3>🏥 Medical Support</h3>
+                <p>First-aid and emergency medical assistance available on campus.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Chaitanya College | Hostel Facilities</p>
+</footer>
+
+</body>
+</html>

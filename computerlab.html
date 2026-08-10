@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Computer Lab</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d47a1;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+.lab-section{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
+
+.lab-section img{
+    width:500px;
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.content{
+    flex:1;
+}
+
+.content h2{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.content p{
+    line-height:1.8;
+    font-size:17px;
+}
+
+.features{
+    margin-top:40px;
+}
+
+.features h2{
+    color:#0d47a1;
+    margin-bottom:20px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#0d47a1;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>College Computer Laboratory</h1>
+    <p>Empowering Students with Modern Technology</p>
+</header>
+
+<div class="container">
+
+    <section class="lab-section">
+
+        <img src="images/computerlab.jpeg">
+
+        <div class="content">
+            <h2>About Our Computer Lab</h2>
+
+            <p>
+                Our Computer Laboratory is equipped with modern desktop
+                computers, high-speed internet, and the latest software.
+                Students use the lab for programming, web development,
+                networking, database management, multimedia projects, and
+                research activities in a comfortable learning environment.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Computer Lab Facilities</h2>
+
+        <div class="feature-grid">
+
+            <div class="card">
+                <h3>💻 Modern Computers</h3>
+                <p>Latest desktop computers with high-performance processors.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌐 High-Speed Internet</h3>
+                <p>Fast broadband connection for learning and research.</p>
+            </div>
+
+            <div class="card">
+                <h3>🖥 Latest Software</h3>
+                <p>Programming tools, Office Suite, IDEs, and design software.</p>
+            </div>
+
+            <div class="card">
+                <h3>📡 Networking Lab</h3>
+                <p>Practical networking and server configuration facilities.</p>
+            </div>
+
+            <div class="card">
+                <h3>📽 Projector</h3>
+                <p>Smart projector for demonstrations and presentations.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔒 Secure Environment</h3>
+                <p>Well-maintained systems with antivirus and backup support.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Chaitanya College | Computer Laboratory</p>
+</footer>
+
+</body>
+</html>
